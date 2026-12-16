@@ -21,7 +21,7 @@ AI for Business Chat Assistant ("the extension") is a Chrome extension with a sm
 
 Everything stays on your computer:
 
-- In Chrome's storage for the extension: reply drafts, requests you make with the "AI reply" button (chat, your instruction, time), snippets you save, the AI activity log, the list of downloaded files, the chats you hid, settings (including the project name your AI gave a chat, your Work focus words and instructions, and which chats are tagged work or personal), a temporary chat-list cache (in memory only), and the pairing key.
+- In Chrome's storage for the extension: reply drafts, requests you make with the "AI reply" button (chat, your instruction, time), snippets you save, the record of what your AI read, the list of downloaded files, the chats you hid, settings (including the project name your AI gave a chat, your Work focus words and instructions, and which chats are tagged work or personal), a temporary chat-list cache (in memory only), and the pairing key.
 - Notifications about who is waiting for a reply are shown by Chrome on this computer only. You can turn them off in the dashboard under **AI replies**.
 - The "Start in Claude" button opens your Claude app with a short instruction (and the project name, if any). It contains no chat content; your AI reads the chats itself through the local plugin, as with any other question.
 - Older messages for search (on by default, switch in the dashboard under **Settings**): the extension reads the older messages WhatsApp Web already stored on this computer (last 180 days, up to 300 per chat) into the WhatsApp tab's memory, so your AI can search them. Nothing is written to disk, no chat is opened, and chats set to "Don't use AI here" are skipped.
@@ -55,7 +55,7 @@ The use of information received from Chrome APIs complies with the Chrome Web St
 
 - The downloaded-files list keeps at most 40 items and 60 days.
 - Other items stay until you clear them. Some lists, like the activity log, also drop their oldest entries on their own.
-- To clear it: open the extension's dashboard, go to **My data**, and press **Clear** for one item or **Clear everything**. You are always asked to confirm.
+- To clear it: open the extension's dashboard, go to **Data on this computer**, and press **Clear** for one item or **Clear everything**. You are always asked to confirm.
 - Removing the extension from Chrome deletes all of its stored data. To remove the pairing key too, delete the folder `~/.whatsapp-readonly-mcp`.
 - Files already saved in your Downloads folder are yours; delete them yourself if you want.
 
