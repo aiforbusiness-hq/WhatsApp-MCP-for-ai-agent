@@ -193,7 +193,7 @@ Since 0.12.0 it is called **AI for Business Chat Assistant** and works the same.
 
 ## Disclaimer
 
-- **Use at your own risk. We are not liable for any loss.** Provided "as is", without warranty (see the MIT License). AI for Business is not responsible for any loss from using it, including lost data, missed or wrong replies, or any action WhatsApp takes on your account.
+- **Use at your own risk. We are not liable for any loss.** Provided "as is", without warranty (see the LICENSE file in the download). AI for Business is not responsible for any loss from using it, including lost data, missed or wrong replies, or any action WhatsApp takes on your account.
 - **For research and study, not for commercial use.**
 - **For business messaging, use the official WhatsApp Business Platform (WABA) or an authorised third-party WhatsApp API provider.**
 - **Unofficial:** not affiliated with WhatsApp, Meta, Anthropic or OpenAI.
